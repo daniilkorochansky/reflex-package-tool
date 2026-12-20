@@ -49,7 +49,7 @@ Optimizing the .package file by repackaging the used data blocks into a new .pac
 ## Resources
 ### Editable Resources
 + **.texture** - Textures for jersey suits, graphic kits, track objects, and so on. A built-in texture converter for converting between `.texture` and `.dds` formats.
-+ **.bxml** - Including the `.material`, `.uicmpnt`, and `.adv` resources. These can be edited in the [Reflex Package Tool](https://github.com/daniilkorochansky/reflex-bxml-editor).
++ **.bxml** - Including the `.material`, `.uicmpnt`, and `.adv` resources. These can be edited in the [Reflex BXML Tool](https://github.com/daniilkorochansky/reflex-bxml-editor).
 + **.bink** - Bink video file in the .bik format. These are the videos that are shown on large stadium screens and elsewhere. Using Rad Video Tools, you can convert .mp4 files to the .bik format.
 + **.script** - Lua code for the game’s UI logic.
 + **.localiz** - Strings and localization keys. Edited using the built‑in Localization Editor.
